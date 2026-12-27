@@ -1,0 +1,9 @@
+{
+  "archetype": "generic",
+  "identity": "editorial",
+  "pages_scanned": 5,
+  "pages_updated": 0,
+  "reason": "editorial identity or non-English build",
+  "schema": "site_identity_layer/1",
+  "version": 1
+}

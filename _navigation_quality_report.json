@@ -1,0 +1,434 @@
+{
+  "generated_at_utc": "2026-12-27T11:50:02.870846Z",
+  "report_schema_version": 1,
+  "summary": {
+    "total_pages_with_permalink": 5,
+    "visible_pages": 5,
+    "hidden_pages": 0,
+    "hidden_topic_index_pages": 0,
+    "hidden_flagged_pages": 0,
+    "visible_pages_without_inbound_links": 0,
+    "visible_orphan_pages": 0,
+    "visible_pages_with_empty_branch_sections": 0,
+    "visible_pages_with_missing_parent_target": 0,
+    "branch_navigation_coverage_percent": 100.0,
+    "inline_internal_link_extractor_scope": "markdown_liquid_subset",
+    "inline_internal_edge_count": 10,
+    "markdown_liquid_subset_inline_internal_edge_count": 10,
+    "inline_internal_target_page_count": 3,
+    "visible_pages_gaining_inbound_from_inline_links": 0,
+    "visible_pages_without_inline_inbound_links": 2,
+    "visible_pages_with_inline_outbound_links": 5,
+    "visible_pages_without_inline_outbound_links": 0,
+    "average_inline_inbound_links_per_visible_page": 2.0,
+    "unresolved_inline_internal_target_count": 0,
+    "unresolved_inline_internal_target_total_count": 0,
+    "unresolved_inline_internal_target_sampled_count": 0,
+    "related_report_edge_count": 12,
+    "related_report_cross_root_edge_count": 0,
+    "related_report_target_page_count": 5,
+    "visible_pages_with_related_report_panel": 3,
+    "visible_pages_without_related_report_panel": 2,
+    "related_report_panel_coverage_percent": 60.0,
+    "average_related_report_links_per_visible_page": 2.4,
+    "unresolved_related_report_target_count": 0,
+    "unresolved_related_report_target_total_count": 0,
+    "unresolved_related_report_target_sampled_count": 0,
+    "sample_edge_count": 36
+  },
+  "samples": {
+    "visible_without_inbound_links": [],
+    "visible_orphan_pages": [],
+    "visible_empty_branch_sections": [],
+    "visible_missing_parent_target": [],
+    "visible_gaining_inbound_from_inline_links": [],
+    "visible_without_inline_inbound_links": [
+      {
+        "basename": "loft_insulation_cost_be9e9b_index",
+        "title": "All Topics",
+        "permalink": "/loft-insulation-cost-uk/contents/"
+      },
+      {
+        "basename": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "title": "All Topics",
+        "permalink": "/loft-insulation-cost-loft-insulation-gran/contents/"
+      }
+    ],
+    "visible_without_inline_outbound_links": [],
+    "visible_without_related_report_panel": [
+      {
+        "basename": "loft_insulation_cost_be9e9b_index",
+        "title": "All Topics",
+        "permalink": "/loft-insulation-cost-uk/contents/"
+      },
+      {
+        "basename": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "title": "All Topics",
+        "permalink": "/loft-insulation-cost-loft-insulation-gran/contents/"
+      }
+    ],
+    "top_inline_internal_targets": [
+      {
+        "basename": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "title": "UK loft insulation grants and eligibility rules",
+        "permalink": "/uk-loft-insulation/",
+        "inline_inbound_count": 4
+      },
+      {
+        "basename": "loft_insulation_cost_be9e9b",
+        "title": "UK loft insulation: real costs, grants and payback",
+        "permalink": "/loft-insulation-cost-uk/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "title": "ECO 4 grants",
+        "permalink": "/eco-4-grants/",
+        "inline_inbound_count": 3
+      }
+    ],
+    "top_related_report_targets": [
+      {
+        "basename": "loft_insulation_cost_be9e9b_index",
+        "title": "All Topics",
+        "permalink": "/loft-insulation-cost-uk/contents/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "title": "All Topics",
+        "permalink": "/loft-insulation-cost-loft-insulation-gran/contents/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "loft_insulation_cost_be9e9b",
+        "title": "UK loft insulation: real costs, grants and payback",
+        "permalink": "/loft-insulation-cost-uk/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "title": "UK loft insulation grants and eligibility rules",
+        "permalink": "/uk-loft-insulation/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "title": "ECO 4 grants",
+        "permalink": "/eco-4-grants/",
+        "related_panel_inbound_count": 2
+      }
+    ],
+    "unresolved_inline_internal_targets": [],
+    "unresolved_related_report_targets": [],
+    "edge_samples": [
+      {
+        "from": "loft_insulation_cost_be9e9b",
+        "to": "loft_insulation_cost_be9e9b_index",
+        "type": "child"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "child"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "parent"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "type": "child"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "type": "child"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "ancestor"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "parent"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "ancestor"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "ancestor"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_index",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "parent"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_index",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "ancestor"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "parent"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "ancestor"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "ancestor"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_index",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_index",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "related_report"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b",
+        "to": "loft_insulation_cost_be9e9b_index",
+        "type": "related_report"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "type": "related_report"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "type": "related_report"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "related_report"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b_index",
+        "type": "related_report"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "type": "related_report"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "type": "related_report"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "related_report"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "related_report"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "type": "related_report"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "to": "loft_insulation_cost_be9e9b_index",
+        "type": "related_report"
+      }
+    ],
+    "inline_edge_samples": [
+      {
+        "from": "loft_insulation_cost_be9e9b",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_index",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_index",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "inline_internal"
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "type": "inline_internal"
+      }
+    ],
+    "related_report_edge_samples": [
+      {
+        "from": "loft_insulation_cost_be9e9b",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b",
+        "to": "loft_insulation_cost_be9e9b_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "to": "loft_insulation_cost_be9e9b",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "to": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+        "to": "loft_insulation_cost_be9e9b_index",
+        "type": "related_report",
+        "cross_root": false
+      }
+    ]
+  },
+  "findings": []
+}

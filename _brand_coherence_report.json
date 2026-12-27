@@ -1,0 +1,20 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Loft Insulation Cost UK",
+ "brand_tokens_searched": [
+  "loft",
+  "insulation",
+  "cost",
+  "uk"
+ ],
+ "full_phrase_match_count": 5,
+ "generated_at": "2026-12-27T11:50:02",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...ion-cost-uk/' | relative_url }}\" title=\"loft insulation cost uk\"> <div class=\"ct-node-thumb\">...\"; pages/loft_insulation_cost_be9e9b.md: \"...pan class=\"article-branch-link-heading\">loft insulation cost uk: all topics</span></a></li> <li><...\"; pages/loft_insulation_cost_be9e9b_index.md: \"## explore topics in loft insulation cost uk the following pages expand on the main...\"; pages/loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c.md: \"...pan class=\"article-branch-link-heading\">loft insulation cost uk: all topics</span></a></li> <li><...\"; pages/loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812.md: \"...pan class=\"article-branch-link-heading\">loft insulation cost uk: all topics</span></a></li> </ul>...\"",
+ "page_sources_scanned": 6,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 1,
+ "verdict": "coherent",
+ "warning": false
+}

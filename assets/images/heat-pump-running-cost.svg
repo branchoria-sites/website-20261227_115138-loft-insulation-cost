@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="chart-title chart-desc" data-chart-kind="comparison" data-chart-contract="data-chart-svg:v1" style="font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <title id="chart-title">Annual running cost: heat pump versus gas boiler</title>
+  <desc id="chart-desc">Annual running cost: heat pump versus gas boiler. Grouped bar comparison of Oct–Dec 2026 price cap: Heat pump £765, Gas boiler £757; Jan–Mar 2027 prices: Heat pump £950, Gas boiler £1,041.</desc>
+  <style>
+    .chart-bg { fill: var(--background, #0f172a); }
+    .chart-panel { fill: var(--panel, #1e293b); stroke: var(--border, #334155); stroke-width: 1.5; }
+    .chart-title { fill: var(--primary-text, #f1f5f9); font-size: 30px; font-weight: 700; }
+    .chart-subtitle { fill: var(--muted-text, #94a3b8); font-size: 18px; font-weight: 500; }
+    .chart-label { fill: var(--primary-text, #f1f5f9); font-size: 18px; font-weight: 600; }
+    .chart-value { fill: var(--primary-text, #f1f5f9); font-size: 17px; font-weight: 700; }
+    .chart-muted { fill: var(--muted-text, #94a3b8); font-size: 15px; font-weight: 500; }
+    .chart-axis { stroke: var(--border, #334155); stroke-width: 2; }
+    .chart-grid { stroke: var(--border, #334155); stroke-width: 1; stroke-dasharray: 4 6; opacity: 0.7; }
+    .chart-source { fill: var(--muted-text, #94a3b8); font-size: 14px; font-weight: 500; }
+  </style>
+  <rect class="chart-bg" x="0" y="0" width="1200" height="675" rx="18"/>
+  <rect class="chart-panel" x="20" y="20" width="1160" height="635" rx="14"/>
+  <text class="chart-title" x="96" y="78">Annual running cost: heat pump versus gas boiler</text>
+  <text class="chart-subtitle" x="96" y="108">Running cost per year, £, at the model&#x27;s default assumptions</text>
+  <line class="chart-grid" x1="246.0" y1="176.0" x2="246.0" y2="543.0"/>
+  <text class="chart-muted" x="246.0" y="569.0" text-anchor="middle">£0</text>
+  <line class="chart-grid" x1="449.0" y1="176.0" x2="449.0" y2="543.0"/>
+  <text class="chart-muted" x="449.0" y="569.0" text-anchor="middle">£260</text>
+  <line class="chart-grid" x1="652.0" y1="176.0" x2="652.0" y2="543.0"/>
+  <text class="chart-muted" x="652.0" y="569.0" text-anchor="middle">£521</text>
+  <line class="chart-grid" x1="855.0" y1="176.0" x2="855.0" y2="543.0"/>
+  <text class="chart-muted" x="855.0" y="569.0" text-anchor="middle">£781</text>
+  <line class="chart-grid" x1="1058.0" y1="176.0" x2="1058.0" y2="543.0"/>
+  <text class="chart-muted" x="1058.0" y="569.0" text-anchor="middle">£1,041</text>
+  <line class="chart-axis" x1="246.0" y1="543.0" x2="1058.0" y2="543.0"/>
+  <rect x="246.0" y="136.0" width="18" height="18" rx="4" fill="var(--accent-1, #fbbf24)"/>
+  <text class="chart-muted" x="272.0" y="151.0">Oct–Dec 2026 price cap</text>
+  <rect x="490.8" y="136.0" width="18" height="18" rx="4" fill="var(--accent-2, #fb923c)"/>
+  <text class="chart-muted" x="516.8" y="151.0">Jan–Mar 2027 prices</text>
+  <text class="chart-label" x="232.0" y="273.8" text-anchor="end">Heat pump</text>
+  <rect x="246.0" y="238.8" width="596.2" height="26.0" rx="6" fill="var(--accent-1, #fbbf24)"/>
+  <text class="chart-value" x="852.2" y="258.8">£765</text>
+  <rect x="246.0" y="270.8" width="740.5" height="26.0" rx="6" fill="var(--accent-2, #fb923c)"/>
+  <text class="chart-value" x="996.5" y="290.8">£950</text>
+  <text class="chart-label" x="232.0" y="457.2" text-anchor="end">Gas boiler</text>
+  <rect x="246.0" y="422.2" width="590.5" height="26.0" rx="6" fill="var(--accent-1, #fbbf24)"/>
+  <text class="chart-value" x="846.5" y="442.2">£757</text>
+  <rect x="246.0" y="454.2" width="812.0" height="26.0" rx="6" fill="var(--accent-2, #fb923c)"/>
+  <text class="chart-value" x="1068.0" y="474.2">£1,041</text>
+  <text class="chart-source" x="96" y="621">Source: Ofgem price cap; DESNZ Electrification of Heat · Data as of 25 December 2026 · Model default: 8,075 kWh/yr heat demand,</text>
+  <text class="chart-source" x="96" y="641">85% efficient boiler, SPF 2.78; excludes standing charges and maintenance.</text>
+</svg>

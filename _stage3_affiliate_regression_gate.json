@@ -1,0 +1,87 @@
+{
+  "generated_at": "2026-12-27T11:50:05",
+  "passed": true,
+  "baseline": {
+    "article_pages": 5,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "loft_insulation_cost_be9e9b": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "loft_insulation_cost_be9e9b_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "current": {
+    "article_pages": 5,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "loft_insulation_cost_be9e9b": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "loft_insulation_cost_be9e9b_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "shared_pages_compared": 5,
+  "regressions": [],
+  "commerce_intent": null,
+  "commerce_intent_reason": "no_brief",
+  "waived_commerce_findings": []
+}

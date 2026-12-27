@@ -1,0 +1,19 @@
+{
+  "pages": [],
+  "role_counts": {},
+  "schema_version": 1,
+  "site": {
+    "archetype": "generic",
+    "brief_chars": 990,
+    "confidence": "low",
+    "scores": {
+      "consumer_research": 1.6,
+      "decision": 1.6,
+      "educational": 0.0,
+      "historical": 0.0
+    },
+    "site_plan_found": false,
+    "source": "default",
+    "workflow_config_found": true
+  }
+}

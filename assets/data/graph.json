@@ -1,0 +1,224 @@
+{
+ "nodes": [
+  {
+   "id": "/loft-insulation-cost-uk/",
+   "label": "UK loft insulation: real costs, grants and payback",
+   "kind": "page",
+   "words": 893
+  },
+  {
+   "id": "/uk-loft-insulation/",
+   "label": "UK loft insulation grants and eligibility rules",
+   "kind": "page",
+   "words": 767
+  },
+  {
+   "id": "/eco-4-grants/",
+   "label": "Who qualifies for ECO 4 loft insulation funding",
+   "kind": "page",
+   "words": 1117
+  }
+ ],
+ "edges": [
+  {
+   "source": "/loft-insulation-cost-uk/",
+   "target": "/eco-4-grants/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/loft-insulation-cost-uk/",
+   "target": "/uk-loft-insulation/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/uk-loft-insulation/",
+   "target": "/eco-4-grants/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/uk-loft-insulation/",
+   "target": "/loft-insulation-cost-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "/loft-insulation-cost-uk/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "/uk-loft-insulation/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.gov.uk/energy-company-obligation",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://insulationmatch.co.uk/eco4-insulation/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.gov.uk/energy-company-obligation",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.gov.uk/energy-company-obligation",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://insulationmatch.co.uk/eco4-insulation/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.gov.uk/energy-company-obligation",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.gov.uk/energy-company-obligation",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://eco4.org.uk/eco-funding/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.gov.uk/government/consultations/design-of-the-energy-company-obligation-eco4-2022-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.gov.uk/government/consultations/design-of-the-energy-company-obligation-eco4-2022-2026",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://eco4.org.uk/eco-funding/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://warmhomeuk.co.uk/grants/loft-insulation/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.gov.uk/energy-company-obligation",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://warmhomeuk.co.uk/grants/loft-insulation/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://insulationmatch.co.uk/eco4-insulation/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://insulationmatch.co.uk/eco4-insulation/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://insulationmatch.co.uk/eco4-insulation/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://warmhomeuk.co.uk/grants/loft-insulation/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://greatbritishenergy.com/loft-insulation-grant/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://www.which.co.uk/reviews/home-grants/article/insulation-grants-aGAZv8p9hGkY",
+   "kind": "cites"
+  },
+  {
+   "source": "/eco-4-grants/",
+   "target": "https://greatbritishenergy.com/eco4-scheme/",
+   "kind": "cites"
+  }
+ ]
+}

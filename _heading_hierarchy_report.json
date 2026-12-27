@@ -1,0 +1,330 @@
+{
+  "site_id": "legacy-53557ddd890b26052336",
+  "status": "measured",
+  "pages_read": 5,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "loft_insulation_cost_be9e9b.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "UK loft insulation: real costs, grants and payback",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 552,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 697,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1880,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Typical installed costs by property type",
+            "position": 3417,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Insulation materials and how price differs",
+            "position": 4669,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Grants and funded support",
+            "position": 6331,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Savings and payback periods",
+            "position": 6950,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Building Regulations, ventilation and damp",
+            "position": 8591,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Questions to ask before you book an installer",
+            "position": 9165,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 10495,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "loft_insulation_cost_be9e9b_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "loft insulation cost UK: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in loft insulation cost UK",
+            "position": 45,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "UK loft insulation grants and eligibility rules",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 418,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 563,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2575,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Main grant schemes for loft insulation",
+            "position": 3359,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Eligibility: who can actually get help",
+            "position": 5584,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to check if you qualify and apply",
+            "position": 6866,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What funding typically covers",
+            "position": 8388,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Things to watch out for",
+            "position": 8968,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 9523,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 10,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Who qualifies for ECO 4 loft insulation funding",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 563,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 708,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1911,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Eligibility rules and benefits criteria",
+            "position": 4174,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Qualifying benefits and property ratings",
+            "position": 11266,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How energy suppliers deliver funding",
+            "position": 16039,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What to ask before applying",
+            "position": 22663,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Pitfalls and timing risks",
+            "position": 29353,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What replaces ECO4 after 2026",
+            "position": 34812,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 37791,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Loft Insulation Cost Loft Insulation Gran: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Loft Insulation Cost Loft Insulation Gran",
+            "position": 63,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

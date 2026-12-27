@@ -1,0 +1,12 @@
+{
+  "kind": "duplicate_meta_description_report",
+  "problem": null,
+  "records_considered": 5,
+  "descriptions_present": 5,
+  "descriptions_absent_or_short": 0,
+  "within_scope_duplicate_groups": [],
+  "across_scope_duplicate_groups": [],
+  "within_scope_duplicate_count": 0,
+  "across_scope_duplicate_count": 0,
+  "site_id": "legacy-53557ddd890b26052336"
+}

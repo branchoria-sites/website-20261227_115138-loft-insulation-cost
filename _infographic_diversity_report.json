@@ -1,0 +1,114 @@
+{
+  "generated_at_utc": "2026-12-27T11:50:02.862978Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 3,
+    "pages_with_zero_infographics": 2,
+    "pages_review_recommended": 2,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 2
+    }
+  },
+  "pages": [
+    {
+      "basename": "loft_insulation_cost_be9e9b_index",
+      "title": "loft insulation cost UK: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_index",
+      "title": "Loft Insulation Cost Loft Insulation Gran: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "loft_insulation_cost_be9e9b",
+      "title": "UK loft insulation: real costs, grants and payback",
+      "infographic_count": 3,
+      "templates": [
+        "versus",
+        "timeline_chain",
+        "myth_facts"
+      ],
+      "roles": [
+        "comparison",
+        "chronology",
+        "myth_busting"
+      ],
+      "titles": [
+        "UK Loft Insulation Costs",
+        "Energy Saving Trust Payback",
+        "Great British Insulation Scheme"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c",
+      "title": "UK loft insulation grants and eligibility rules",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "quadrant",
+        "list_vertical"
+      ],
+      "roles": [
+        "process",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "ECO 4 Loft Insulation Application Steps",
+        "ECO 4 GBIS Warm Homes Plan",
+        "Loft Insulation Grant Coverage"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.286,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812",
+      "title": "Who qualifies for ECO 4 loft insulation funding",
+      "infographic_count": 3,
+      "templates": [
+        "cards_grid",
+        "timeline_history",
+        "process_chevrons"
+      ],
+      "roles": [
+        "summary",
+        "chronology",
+        "process"
+      ],
+      "titles": [
+        "ECO 4 Benefit and EPC Rules",
+        "Four Steps to ECO 4 Insulation",
+        "ECO 4 £4 Billion and 2026 Close"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

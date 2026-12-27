@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "links_scanned": 10,
+  "unreadable_destination_total": 10,
+  "links": [
+    {
+      "page": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812.md",
+      "anchor": "https://warmhomeuk.co.uk/grants/loft-insulation/",
+      "target": "https://warmhomeuk.co.uk/grants/loft-insulation/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812.md",
+      "anchor": "https://www.which.co.uk/reviews/home-grants/article/insulation-grants-aGAZv8p9hGkY",
+      "target": "https://www.which.co.uk/reviews/home-grants/article/insulation-grants-aGAZv8p9hGkY",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812.md",
+      "anchor": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+      "target": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812.md",
+      "anchor": "https://greatbritishenergy.com/loft-insulation-grant/",
+      "target": "https://greatbritishenergy.com/loft-insulation-grant/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812.md",
+      "anchor": "https://insulationmatch.co.uk/eco4-insulation/",
+      "target": "https://insulationmatch.co.uk/eco4-insulation/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812.md",
+      "anchor": "https://eco4.org.uk/eco-funding/",
+      "target": "https://eco4.org.uk/eco-funding/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812.md",
+      "anchor": "https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data",
+      "target": "https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812.md",
+      "anchor": "https://www.gov.uk/energy-company-obligation",
+      "target": "https://www.gov.uk/energy-company-obligation",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812.md",
+      "anchor": "https://greatbritishenergy.com/eco4-scheme/",
+      "target": "https://greatbritishenergy.com/eco4-scheme/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812.md",
+      "anchor": "https://www.gov.uk/government/consultations/design-of-the-energy-company-obligation-eco4-2022-2026",
+      "target": "https://www.gov.uk/government/consultations/design-of-the-energy-company-obligation-eco4-2022-2026",
+      "generic": false,
+      "probable_mismatch": false
+    }
+  ],
+  "generic_anchor_total": 0,
+  "probable_mismatch_total": 0,
+  "overoptimized_anchors": {},
+  "overoptimized_anchor_total": 0,
+  "rule": {
+    "generic_vocabulary": [
+      "click here",
+      "details",
+      "here",
+      "learn more",
+      "more info",
+      "read more",
+      "see more",
+      "this article",
+      "this page"
+    ],
+    "max_distinct_destinations_per_anchor": 1
+  },
+  "grants_authority": false,
+  "site_id": "legacy-53557ddd890b26052336",
+  "pages_read": 5,
+  "status": "measured"
+}

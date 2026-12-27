@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "page_count": 1,
+  "total_page_seconds": 100.5093,
+  "average_page_seconds": 100.5093,
+  "phase_totals_seconds": {
+    "youtube": 91.5212,
+    "media_svg": 8.7664,
+    "content_assembly": 0.1039,
+    "quality_write": 0.041,
+    "preparation": 0.0354,
+    "internal_links": 0.0196,
+    "content_cleanup_final": 0.0192,
+    "monetization": 0.0023,
+    "content_cleanup_initial": 0.0004
+  },
+  "slowest_pages": [
+    {
+      "base_name": "loft_insulation_cost_be9e9b",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 100.5093,
+      "phases": {
+        "preparation": 0.0354,
+        "content_cleanup_initial": 0.0004,
+        "internal_links": 0.0196,
+        "content_cleanup_final": 0.0192,
+        "media_svg": 8.7664,
+        "youtube": 91.5212,
+        "content_assembly": 0.1039,
+        "monetization": 0.0023,
+        "quality_write": 0.041
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "loft_insulation_cost_be9e9b",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 100.5093,
+      "phases": {
+        "preparation": 0.0354,
+        "content_cleanup_initial": 0.0004,
+        "internal_links": 0.0196,
+        "content_cleanup_final": 0.0192,
+        "media_svg": 8.7664,
+        "youtube": 91.5212,
+        "content_assembly": 0.1039,
+        "monetization": 0.0023,
+        "quality_write": 0.041
+      }
+    }
+  ],
+  "timed_pages": 1,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": false,
+    "mode": "process",
+    "worker_count": 1,
+    "workers_raw": "auto",
+    "max_workers": 2,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 0,
+    "reused_pages": 2,
+    "rebuilt_pages": 1,
+    "error_pages": 0,
+    "page_work_wall_seconds": 100.8063,
+    "rebuilt_pages_per_minute": 0.5952,
+    "queued_rebuild_pages_per_minute": 0.0,
+    "apparent_page_work_speedup": 0.9971,
+    "worker_cpu_clock": "process",
+    "worker_cpu_seconds": null,
+    "worker_process_cpu_seconds": null,
+    "worker_thread_cpu_seconds": null,
+    "worker_cpu_to_wall_ratio": null,
+    "page_work_parallel_efficiency": 0.9971,
+    "worker_cpu_per_slot": null,
+    "youtube_cache_prepare": null,
+    "process_worker_diagnostics": {
+      "completed_pages": 0,
+      "successful_pages": 0,
+      "failed_pages": 0,
+      "worker_summary": {},
+      "slowest_worker_pages": [],
+      "cpu_clock": "process",
+      "worker_cpu_seconds": null,
+      "total_worker_cpu_seconds": null,
+      "worker_process_cpu_seconds": null,
+      "worker_thread_cpu_seconds": null,
+      "total_worker_process_cpu_seconds": null,
+      "total_worker_thread_cpu_seconds": null
+    }
+  }
+}

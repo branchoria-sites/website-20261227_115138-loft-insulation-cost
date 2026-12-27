@@ -1,0 +1,710 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 3,
+ "source_count": 10,
+ "pages": [
+  {
+   "url": "/loft-insulation-cost-uk/",
+   "title": "UK loft insulation: real costs, grants and payback",
+   "description": "Loft insulation is one of the cheapest ways to cut heating bills, and for most UK homes the installed cost sits between roughly \u00a3500 and \u00a31,300 \u2014 about \u00a3750...",
+   "word_count": 893,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Typical installed costs by property type"
+    },
+    {
+     "level": 2,
+     "text": "Insulation materials and how price differs"
+    },
+    {
+     "level": 2,
+     "text": "Grants and funded support"
+    },
+    {
+     "level": 2,
+     "text": "Savings and payback periods"
+    },
+    {
+     "level": 2,
+     "text": "Building Regulations, ventilation and damp"
+    },
+    {
+     "level": 2,
+     "text": "Questions to ask before you book an installer"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 11,
+    "speculation": 1,
+    "inference": 5,
+    "reported_fact": 1
+   }
+  },
+  {
+   "url": "/uk-loft-insulation/",
+   "title": "UK loft insulation grants and eligibility rules",
+   "description": "UK homeowners can sometimes get loft insulation free or at a reduced cost, but only if they meet specific eligibility rules that differ between schemes...",
+   "word_count": 767,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Main grant schemes for loft insulation"
+    },
+    {
+     "level": 2,
+     "text": "Eligibility: who can actually get help"
+    },
+    {
+     "level": 2,
+     "text": "How to check if you qualify and apply"
+    },
+    {
+     "level": 2,
+     "text": "What funding typically covers"
+    },
+    {
+     "level": 2,
+     "text": "Things to watch out for"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 7,
+    "reported_fact": 2,
+    "inference": 2,
+    "speculation": 2
+   }
+  },
+  {
+   "url": "/eco-4-grants/",
+   "title": "Who qualifies for ECO 4 loft insulation funding",
+   "description": "ECO4 lets larger energy suppliers pay for loft insulation in low-income and benefit-receiving households, with rules varying by supplier.",
+   "word_count": 1117,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Eligibility rules and benefits criteria"
+    },
+    {
+     "level": 3,
+     "text": "Qualifying benefits and property ratings"
+    },
+    {
+     "level": 2,
+     "text": "How energy suppliers deliver funding"
+    },
+    {
+     "level": 2,
+     "text": "What to ask before applying"
+    },
+    {
+     "level": 2,
+     "text": "Pitfalls and timing risks"
+    },
+    {
+     "level": 2,
+     "text": "What replaces ECO4 after 2026"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 34,
+   "unique_sources": 10,
+   "modality_counts": {
+    "statement": 21,
+    "speculation": 1,
+    "reported_fact": 3,
+    "inference": 2
+   }
+  }
+ ],
+ "sources": [
+  {
+   "href": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+   "label": "UK Home Energy. \u201cECO4 Scheme: Eligibility, What It Pays For and the 31 December 2026 End Date.\u201d https://www.ukhomeenergy.co.uk/guides/eco4-scheme/. Accessed 12 December 2026",
+   "domain": "ukhomeenergy.co.uk",
+   "cited_by": 9
+  },
+  {
+   "href": "https://www.gov.uk/energy-company-obligation",
+   "label": "GOV.UK. \u201cHelp from your energy supplier: the Energy Company Obligation.\u201d https://www.gov.uk/energy-company-obligation. Accessed 12 December 2026",
+   "domain": "gov.uk",
+   "cited_by": 6
+  },
+  {
+   "href": "https://insulationmatch.co.uk/eco4-insulation/",
+   "label": "InsulationMatch. \u201cECO4 Insulation Grants: Eligibility & Status to Dec 2026.\u201d https://insulationmatch.co.uk/eco4-insulation/. Accessed 12 December 2026",
+   "domain": "insulationmatch.co.uk",
+   "cited_by": 5
+  },
+  {
+   "href": "https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data",
+   "label": "Ofgem. \u201cEnergy Company Obligation public reports and data.\u201d https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data. Accessed 12 December 2026",
+   "domain": "ofgem.gov.uk",
+   "cited_by": 4
+  },
+  {
+   "href": "https://warmhomeuk.co.uk/grants/loft-insulation/",
+   "label": "WarmHomeUK. \u201cLoft Insulation Funding and Current Costs 2026.\u201d https://warmhomeuk.co.uk/grants/loft-insulation/. Accessed 12 December 2026",
+   "domain": "warmhomeuk.co.uk",
+   "cited_by": 3
+  },
+  {
+   "href": "https://eco4.org.uk/eco-funding/",
+   "label": "ECO4.org.uk. \u201cEco Funding",
+   "domain": "eco4.org.uk",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.gov.uk/government/consultations/design-of-the-energy-company-obligation-eco4-2022-2026",
+   "label": "GOV.UK. \u201cDesign of the Energy Company Obligation ECO4: 2022-2026.\u201d https://www.gov.uk/government/consultations/design-of-the-energy-company-obligation-eco4-2022-2026. Accessed 12 December 2026",
+   "domain": "gov.uk",
+   "cited_by": 2
+  },
+  {
+   "href": "https://greatbritishenergy.com/loft-insulation-grant/",
+   "label": "Great British Energy. \u201cLoft Insulation Grants 2026: Who Gets It Free.\u201d https://greatbritishenergy.com/loft-insulation-grant/. Accessed 12 December 2026",
+   "domain": "greatbritishenergy.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.which.co.uk/reviews/home-grants/article/insulation-grants-aGAZv8p9hGkY",
+   "label": "Which?. \u201cFree insulation deals from energy suppliers.\u201d https://www.which.co.uk/reviews/home-grants/article/insulation-grants-aGAZv8p9hGkY. Accessed 12 December 2026",
+   "domain": "which.co.uk",
+   "cited_by": 1
+  },
+  {
+   "href": "https://greatbritishenergy.com/eco4-scheme/",
+   "label": "Great British Energy. \u201cECO4 Scheme 2026: Free Boilers & Insulation (Who Qualifies).\u201d https://greatbritishenergy.com/eco4-scheme/. Accessed 12 December 2026",
+   "domain": "greatbritishenergy.com",
+   "cited_by": 1
+  }
+ ],
+ "claims": [
+  {
+   "page": "/loft-insulation-cost-uk/",
+   "text": "Loft insulation is one of the cheapest ways to cut heating bills, and for most UK homes the installed cost sits between roughly \u00a3500 and \u00a31,300 \u2014 about \u00a3750 for a typical three-bedroom semi-detached house with 270 mm of mineral wool. DIY materials can cost as little as \u00a3150 to \u00a3450. Because an uninsulated roof lets around a quarter of a home's heat escape, the payback can be quick \u2014 often only a few years when starting from no insulation \u2014 but topping up a loft that already has 100 mm or more saves very little and may take decades to pay for itself on bills alone. This guide sets out typical installed and DIY costs by property type and insulation material, what grant support may be available, how long insulation takes to pay back, and what to check before hiring an installer.",
+   "modality": "speculation",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/loft-insulation-cost-uk/",
+   "text": "Professional installation with 270 mm mineral wool typically costs about \u00a3654 for a terraced house and up to \u00a31,206 for a detached house or bungalow, with a standard quilt installation averaging around \u00a3725. For a typical semi-detached home, expect roughly \u00a3600 to \u00a31,000 fitted, or about \u00a3750 on average. One price guide that sampled firms publishing their own rates put the professional range at \u00a3500 to \u00a31,300, again centred on about \u00a3750 for a typical semi. A separate consumer guide, working with RICS cost data, splits professional prices by terraced, semi-detached and detached homes and notes that costs vary by where you live in the country.",
+   "modality": "inference",
+   "markers": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/loft-insulation-cost-uk/",
+   "text": "Mineral wool rolls from a builders' merchant cost from about \u00a3300 for a three-bed semi, while one guide puts total DIY materials at \u00a3150 to \u00a3450. DIY suits lofts that are easy to get into, dry and not flat-roofed; damp lofts or flat roofs should be assessed professionally first.",
+   "modality": "inference",
+   "markers": [
+    3,
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/loft-insulation-cost-uk/",
+   "text": "Prices are estimates and vary by loft size, access, insulation type and any extra work such as clearing stored items or boarding; the main cost drivers are loft size and the type of insulation chosen.",
+   "modality": "inference",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/loft-insulation-cost-uk/",
+   "text": "Mineral wool rolls are the cheapest and most common option, straightforward to lay between and over joists, and they underpin most published price guides. Rigid insulation boards cost more than rolls and tend to be used where space is tight or the loft is boarded for storage.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/loft-insulation-cost-uk/",
+   "text": "Most UK guides price mineral wool at 270 mm depth, which is the depth the Energy Saving Trust recommends as a minimum. Quotes should state which material and depth are included, and whether VAT and extras such as loft clearing are covered.",
+   "modality": "statement",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/loft-insulation-cost-uk/",
+   "text": "Eligibility usually depends on factors such as household income, benefits received or the property's energy performance rating, and rules change over time, so any headline about \"free insulation\" should be verified rather than assumed. One price guide notes that its advice is checked against GOV.UK and Ofgem, which are the places to confirm current eligibility before relying on a grant offer.",
+   "modality": "inference",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/loft-insulation-cost-uk/",
+   "text": "The Energy Saving Trust estimates that taking a bare loft to 270 mm saves about \u00a3190 a year in Great Britain (\u00a3240 in Northern Ireland), while Which? puts potential savings at up to \u00a3360 a year depending on the home. Expertsure cites Energy Saving Trust data putting savings at up to \u00a3360 a year for a detached home going from no insulation to 270 mm. Against a typical \u00a3750 install, that implies a payback of roughly two to four years from a bare loft \u2014 an estimate derived from the published figures rather than a guaranteed figure. A top-up from 120 mm to 270 mm saves only about \u00a317 a year, so it is mainly a comfort measure rather than a money-saver and would not pay back on bills alone for decades. Loft insulation correctly fitted should last around 40 years.",
+   "modality": "inference",
+   "markers": [
+    2,
+    3,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/loft-insulation-cost-uk/",
+   "text": "Actual savings depend on your heating fuel, property and how warm you keep your home.",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/loft-insulation-cost-uk/",
+   "text": "Roofs and lofts need to breathe, and installers should not block eaves ventilation or create damp traps. Work should comply with Building Regulations, and it is sensible to use an installer registered with a relevant scheme, such as MCS-certified installers. If your loft is already damp, or you plan to convert it into a room, get a professional assessment before insulating.",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/loft-insulation-cost-uk/",
+   "text": "If my loft already has 100 mm or more, is a top-up worth it, or am I paying mainly for comfort? Am I eligible for any current grant, and has the installer worked with funded schemes?",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/uk-loft-insulation/",
+   "text": "The main support routes have been the Energy Company Obligation (ECO4) and the Great British Insulation Scheme (GBIS), while the government\u2019s Warm Homes Plan, announced in January 2026, is intended to replace earlier insulation funding with \u00a315 billion of grants and low or zero-interest loans for measures including insulation. Eligibility usually depends on household income, benefits received, or the energy efficiency of the property, and many households will not qualify.",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/uk-loft-insulation/",
+   "text": "Under ECO4, loft insulation can be covered for low-income or vulnerable households, though the exact level of support depends on the supplier and the property. The Great British Insulation Scheme was designed to reach a broader group than ECO4, including homes in lower council tax bands or with poorer energy efficiency ratings, and could contribute towards loft insulation costs. Both schemes sit alongside local authority offers, which vary by council and sometimes provide top-up funding or more flexible local criteria.",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/uk-loft-insulation/",
+   "text": "It promises grants and low or zero-interest loans for solar panels, heat pumps, batteries, double glazing, draughtproofing and insulation, and it replaces previous government schemes that supported insulation, including several versions of ECO and the Great British Insulation Scheme. Because the plan is newer, detailed eligibility rules and application routes were still being rolled out at the time of writing, so homeowners should treat earlier scheme guidance as background rather than a current entitlement.",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/uk-loft-insulation/",
+   "text": "ECO4 support is generally targeted at low-income households, people receiving certain means-tested benefits, or homes with low energy performance certificate (EPC) ratings. GBIS tended to focus on property characteristics such as council tax band and existing insulation levels rather than benefits alone, although rules varied by delivery body. Local authority schemes can set their own conditions, and some councils have offered support to landlords as well as owner-occupiers; one older report noted landlords could claim up to \u00a31,500 for loft or cavity insulation under an energy saving allowance, though that figure predates current schemes and should not be treated as a present entitlement. An EPC rates a home\u2019s energy efficiency from A to G, with lower-rated homes more likely to qualify for insulation support.",
+   "modality": "inference",
+   "markers": [
+    1,
+    3,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/uk-loft-insulation/",
+   "text": "Because funding is allocated by obligated energy suppliers and local authorities rather than a single central pot, two similar homes in different areas or with different suppliers may face different eligibility outcomes. \u201cFree insulation\u201d offers should be treated with caution unless the household has confirmed it meets the specific scheme criteria.",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/uk-loft-insulation/",
+   "text": "Homeowners can start by using an online eligibility tool to see which schemes they might qualify for; such tools typically ask about income, benefits, property type and current insulation. For ECO4, the practical route is usually to contact your energy supplier directly and ask whether it has funding available for loft insulation. Local council websites are the best source for authority-run offers, and some councils maintain lists of approved installers. Where a grant is approved, the work should be carried out by an accredited installer, and the quote should state exactly what the grant covers and whether any household contribution is required.",
+   "modality": "inference",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/uk-loft-insulation/",
+   "text": "Grants may cover the full cost of loft insulation or only part of it, depending on the scheme and the household\u2019s circumstances. Support is more likely to apply to standard mineral wool insulation laid to the recommended depth than to premium alternatives such as spray foam or rigid board, which cost more and may fall outside funded scope. Homes that already have substantial loft insulation may be excluded, since funding is generally aimed at under-insulated properties rather than topping up already adequate levels.",
+   "modality": "speculation",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/uk-loft-insulation/",
+   "text": "Scheme rules change frequently, and the Warm Homes Plan is replacing previous programmes, so eligibility information from even a year ago may be outdated. Householders should also be wary of unsupported cold calls or online ads promising \u201cfree government insulation\u201d without verifying the scheme and the installer. Finally, a grant does not remove the need for proper ventilation: adding insulation can make a loft colder and increase condensation risk if eaves vents are blocked or airflow is restricted.",
+   "modality": "speculation",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/eco-4-grants/",
+   "text": "ECO4 targets low-income, vulnerable and fuel-poor households rather than being open to everyone. Owner-occupiers generally need a qualifying benefit and an EPC rating of D, E, F or G; private tenants usually need the property to be rated E, F or G and must have the landlord\u2019s permission. Households that do not receive benefits can still be referred by their council or a health route under the flexible eligibility rules, known as ECO4 Flex, and council or housing association homes let below market rent may qualify without a benefit. The qualifying benefits include means-tested options such as Universal Credit and Pension Credit, alongside other income-related and disability benefits. Your EPC rating can be checked free of charge on the government\u2019s EPC register, and it matters because funding is concentrated on homes rated D to G where insulation is expected to deliver the biggest bill savings.",
+   "modality": "statement",
+   "markers": [
+    3,
+    5,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+     "domain": "ukhomeenergy.co.uk",
+     "label": "UK Home Energy. \u201cECO4 Scheme: Eligibility, What It Pays For and the 31 December 2026 End Date.\u201d https://www.ukhomeenergy.co.uk/guides/eco4-scheme/. Accessed 12 December 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://insulationmatch.co.uk/eco4-insulation/",
+     "domain": "insulationmatch.co.uk",
+     "label": "InsulationMatch. \u201cECO4 Insulation Grants: Eligibility & Status to Dec 2026.\u201d https://insulationmatch.co.uk/eco4-insulation/. Accessed 12 December 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.gov.uk/energy-company-obligation",
+     "domain": "gov.uk",
+     "label": "GOV.UK. \u201cHelp from your energy supplier: the Energy Company Obligation.\u201d https://www.gov.uk/energy-company-obligation. Accessed 12 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/eco-4-grants/",
+   "text": "If your home already has substantial loft insulation, a supplier may decline to fund more, since ECO4 measures are aimed at under-insulated properties rather than topping up adequate existing layers.",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://insulationmatch.co.uk/eco4-insulation/",
+     "domain": "insulationmatch.co.uk",
+     "label": "InsulationMatch. \u201cECO4 Insulation Grants: Eligibility & Status to Dec 2026.\u201d https://insulationmatch.co.uk/eco4-insulation/. Accessed 12 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/eco-4-grants/",
+   "text": "The main benefit routes named in published guidance include Universal Credit, Pension Credit, income-based Jobseeker\u2019s Allowance, income-related Employment and Support Allowance, Income Support, Working Tax Credit, Child Tax Credit, Housing Benefit and certain disability benefits, though the full list can change and suppliers may apply their own interpretation. For owner-occupied homes, the property must normally fall in EPC bands D to G; for private rented homes, the threshold is E to G. These bands exist because ECO4\u2019s central obligation is to deliver annual bill savings, and suppliers prioritise homes where insulation is expected to make the largest difference.",
+   "modality": "reported_fact",
+   "markers": [
+    3,
+    7,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+     "domain": "ukhomeenergy.co.uk",
+     "label": "UK Home Energy. \u201cECO4 Scheme: Eligibility, What It Pays For and the 31 December 2026 End Date.\u201d https://www.ukhomeenergy.co.uk/guides/eco4-scheme/. Accessed 12 December 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data",
+     "domain": "ofgem.gov.uk",
+     "label": "Ofgem. \u201cEnergy Company Obligation public reports and data.\u201d https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data. Accessed 12 December 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.gov.uk/energy-company-obligation",
+     "domain": "gov.uk",
+     "label": "GOV.UK. \u201cHelp from your energy supplier: the Energy Company Obligation.\u201d https://www.gov.uk/energy-company-obligation. Accessed 12 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/eco-4-grants/",
+   "text": "It is a supplier obligation: the government requires medium and large gas and electricity suppliers \u2014 including British Gas, EDF Energy, E.ON, OVO, Scottish Power and SSE \u2014 to fund energy efficiency measures such as loft insulation, cavity wall insulation, solid wall insulation and heating upgrades. The scheme is worth around \u00a34 billion and runs under the Home Heating Cost Reduction Obligation (HHCRO), which obliges suppliers to achieve \u00a3224.3 million in annual bill savings for domestic premises by 31 December 2026.",
+   "modality": "reported_fact",
+   "markers": [
+    6,
+    7,
+    10
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://eco4.org.uk/eco-funding/",
+     "domain": "eco4.org.uk",
+     "label": "ECO4.org.uk. \u201cEco Funding"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data",
+     "domain": "ofgem.gov.uk",
+     "label": "Ofgem. \u201cEnergy Company Obligation public reports and data.\u201d https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data. Accessed 12 December 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://www.gov.uk/government/consultations/design-of-the-energy-company-obligation-eco4-2022-2026",
+     "domain": "gov.uk",
+     "label": "GOV.UK. \u201cDesign of the Energy Company Obligation ECO4: 2022-2026.\u201d https://www.gov.uk/government/consultations/design-of-the-energy-company-obligation-eco4-2022-2026. Accessed 12 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/eco-4-grants/",
+   "text": "One supplier may still have budget for loft insulation while another has already met its target or is prioritising different measures such as boilers or heat pumps. Suppliers typically work through approved installers and surveyors: the supplier or its partner arranges a survey, confirms which measures are eligible, schedules the installation, and then reports the completed work to Ofgem so it counts toward the supplier\u2019s obligation. You should not assume \u201cfree\u201d means fully funded; suppliers may require a household contribution depending on the measure, the property and the remaining budget.",
+   "modality": "statement",
+   "markers": [
+    1,
+    6,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://warmhomeuk.co.uk/grants/loft-insulation/",
+     "domain": "warmhomeuk.co.uk",
+     "label": "WarmHomeUK. \u201cLoft Insulation Funding and Current Costs 2026.\u201d https://warmhomeuk.co.uk/grants/loft-insulation/. Accessed 12 December 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://eco4.org.uk/eco-funding/",
+     "domain": "eco4.org.uk",
+     "label": "ECO4.org.uk. \u201cEco Funding"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data",
+     "domain": "ofgem.gov.uk",
+     "label": "Ofgem. \u201cEnergy Company Obligation public reports and data.\u201d https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data. Accessed 12 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/eco-4-grants/",
+   "text": "Check the EPC register first so you do not waste time on a property rated C or above that is unlikely to qualify. Does my supplier still have ECO4 funding?",
+   "modality": "inference",
+   "markers": [
+    8
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://www.gov.uk/energy-company-obligation",
+     "domain": "gov.uk",
+     "label": "GOV.UK. \u201cHelp from your energy supplier: the Energy Company Obligation.\u201d https://www.gov.uk/energy-company-obligation. Accessed 12 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/eco-4-grants/",
+   "text": "Ask your gas or electricity supplier directly whether it has budget for loft insulation under ECO4, because remaining funds vary by supplier and can run out before the deadline. Is the installer accredited?",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data",
+     "domain": "ofgem.gov.uk",
+     "label": "Ofgem. \u201cEnergy Company Obligation public reports and data.\u201d https://www.ofgem.gov.uk/energy-company-obligation-eco/contacts-guidance-and-resources/eco-public-reports-and-data. Accessed 12 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/eco-4-grants/",
+   "text": "Work should be carried out by an accredited installer so it counts under ECO4 and complies with scheme rules. Will I have to pay anything?",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+     "domain": "ukhomeenergy.co.uk",
+     "label": "UK Home Energy. \u201cECO4 Scheme: Eligibility, What It Pays For and the 31 December 2026 End Date.\u201d https://www.ukhomeenergy.co.uk/guides/eco4-scheme/. Accessed 12 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/eco-4-grants/",
+   "text": "Confirm whether the grant covers the full cost or whether a contribution is expected, and get that figure in writing before any survey or installation begins. Can the work be finished and lodged by 31 December 2026?",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://warmhomeuk.co.uk/grants/loft-insulation/",
+     "domain": "warmhomeuk.co.uk",
+     "label": "WarmHomeUK. \u201cLoft Insulation Funding and Current Costs 2026.\u201d https://warmhomeuk.co.uk/grants/loft-insulation/. Accessed 12 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/eco-4-grants/",
+   "text": "ECO4 ends on that date, and completed work must be lodged with Ofgem by then; installers are already prioritising jobs they can finish in time.",
+   "modality": "statement",
+   "markers": [
+    3,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+     "domain": "ukhomeenergy.co.uk",
+     "label": "UK Home Energy. \u201cECO4 Scheme: Eligibility, What It Pays For and the 31 December 2026 End Date.\u201d https://www.ukhomeenergy.co.uk/guides/eco4-scheme/. Accessed 12 December 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://insulationmatch.co.uk/eco4-insulation/",
+     "domain": "insulationmatch.co.uk",
+     "label": "InsulationMatch. \u201cECO4 Insulation Grants: Eligibility & Status to Dec 2026.\u201d https://insulationmatch.co.uk/eco4-insulation/. Accessed 12 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/eco-4-grants/",
+   "text": "ECO4 closes on 31 December 2026, and anything advertising ECO4 funding after that date is out of date. Work must not only be installed but also formally lodged with Ofgem by the end date, so installers are prioritising surveys and jobs they can complete quickly; leaving an application until autumn or winter 2026 may mean no supplier can fit you in.",
+   "modality": "statement",
+   "markers": [
+    3,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+     "domain": "ukhomeenergy.co.uk",
+     "label": "UK Home Energy. \u201cECO4 Scheme: Eligibility, What It Pays For and the 31 December 2026 End Date.\u201d https://www.ukhomeenergy.co.uk/guides/eco4-scheme/. Accessed 12 December 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://insulationmatch.co.uk/eco4-insulation/",
+     "domain": "insulationmatch.co.uk",
+     "label": "InsulationMatch. \u201cECO4 Insulation Grants: Eligibility & Status to Dec 2026.\u201d https://insulationmatch.co.uk/eco4-insulation/. Accessed 12 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/eco-4-grants/",
+   "text": "Other risks include assuming every supplier offers the same terms, and falling for cold calls or online ads promising \u201cfree government insulation\u201d without verifying the supplier and installer. The Great British Insulation Scheme closed to new applications on 31 March 2026, so older advice pointing to GBIS as an alternative is no longer current. If ECO4 does not apply to your household, the remaining routes include council-run ECO4 Flex referrals and, in England, the Warm Homes: Local Grant, though these have separate income and property criteria.",
+   "modality": "statement",
+   "markers": [
+    1,
+    3,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://warmhomeuk.co.uk/grants/loft-insulation/",
+     "domain": "warmhomeuk.co.uk",
+     "label": "WarmHomeUK. \u201cLoft Insulation Funding and Current Costs 2026.\u201d https://warmhomeuk.co.uk/grants/loft-insulation/. Accessed 12 December 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+     "domain": "ukhomeenergy.co.uk",
+     "label": "UK Home Energy. \u201cECO4 Scheme: Eligibility, What It Pays For and the 31 December 2026 End Date.\u201d https://www.ukhomeenergy.co.uk/guides/eco4-scheme/. Accessed 12 December 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://greatbritishenergy.com/loft-insulation-grant/",
+     "domain": "greatbritishenergy.com",
+     "label": "Great British Energy. \u201cLoft Insulation Grants 2026: Who Gets It Free.\u201d https://greatbritishenergy.com/loft-insulation-grant/. Accessed 12 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/eco-4-grants/",
+   "text": "ECO4 is the last supplier-funded phase under the current obligation structure, and the government is not replacing it with another supplier scheme. From 2027, support in England is expected to shift to council-administered routes such as the Warm Homes: Local Grant and measures such as the Boiler Upgrade Scheme, though those programmes cover different measures and have separate eligibility rules. If you are reading this after ECO4 has closed, your first step should be to contact your local council about local grant availability rather than approaching an energy supplier for ECO4 funding.",
+   "modality": "inference",
+   "markers": [
+    2,
+    3,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.which.co.uk/reviews/home-grants/article/insulation-grants-aGAZv8p9hGkY",
+     "domain": "which.co.uk",
+     "label": "Which?. \u201cFree insulation deals from energy suppliers.\u201d https://www.which.co.uk/reviews/home-grants/article/insulation-grants-aGAZv8p9hGkY. Accessed 12 December 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.ukhomeenergy.co.uk/guides/eco4-scheme/",
+     "domain": "ukhomeenergy.co.uk",
+     "label": "UK Home Energy. \u201cECO4 Scheme: Eligibility, What It Pays For and the 31 December 2026 End Date.\u201d https://www.ukhomeenergy.co.uk/guides/eco4-scheme/. Accessed 12 December 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://greatbritishenergy.com/eco4-scheme/",
+     "domain": "greatbritishenergy.com",
+     "label": "Great British Energy. \u201cECO4 Scheme 2026: Free Boilers & Insulation (Who Qualifies).\u201d https://greatbritishenergy.com/eco4-scheme/. Accessed 12 December 2026"
+    }
+   ]
+  }
+ ]
+}

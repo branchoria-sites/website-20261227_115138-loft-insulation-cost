@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "legacy-53557ddd890b26052336",
+    "identity_source": "legacy_root_set",
+    "network": "unassigned",
+    "title": "Loft Insulation Cost UK",
+    "canonical_url": "https://branchoria-sites.github.io/website-20261227_115138-loft-insulation-cost",
+    "description": "Practical guides on Loft Insulation Cost UK, organized for fast browsing and comparison.",
+    "primary_focus_id": "home-services",
+    "focus_ids": [
+      "home-services",
+      "finance"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-ec780d643b58e79ba6df",
+  "previous_release_id": "release-ec780d643b58e79ba6df",
+  "generated_at": "2026-12-27T11:49:52Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "legacy-53557ddd890b26052336:page:88a8bcdd6d18fc8c6909d7ae",
+      "logical_id": "loft-insulation-cost-be9e9b",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261227_115138-loft-insulation-cost/loft-insulation-cost-uk/",
+      "title": "UK loft insulation: real costs, grants and payback",
+      "summary": "Loft insulation is one of the cheapest ways to cut heating bills, and for most UK homes the installed cost sits between roughly £500 and £1,300 — about £750 for a typical three-bedroom semi-detached house with 270 mm of mineral wool. DIY materials can cost as little as £150 to £450.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "loft-insulation-cost-uk"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:b6ed2ae415c2fb010e04bb5a14c1c3cffcca6831745c544e96f3eb272e39f4a2",
+      "reconciliation_fingerprint": "sha256:c6c2cf2cc030eef37896166a5f052c79be0172cad17b8aafbc063a973e00b7e4",
+      "updated_at": "2026-12-27T11:20:51Z"
+    },
+    {
+      "id": "legacy-53557ddd890b26052336:page:cb0993130d383eeeede661b1",
+      "logical_id": "loft-insulation-cost-be9e9b:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261227_115138-loft-insulation-cost/loft-insulation-cost-uk/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of loft insulation cost UK, covering UK loft insulation.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "legacy-53557ddd890b26052336:page:88a8bcdd6d18fc8c6909d7ae"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:0c0e636ca0e2541c6c542d908646499831465f26326961003059eece00d56312",
+      "reconciliation_fingerprint": "sha256:e09827e26ccfac446f65b92017e8fc0231fab1fd06282ba86e3e9d6255bc03f1",
+      "updated_at": "2026-12-27T11:48:09Z"
+    },
+    {
+      "id": "legacy-53557ddd890b26052336:page:3bf57fc0ef5e5eef6b7a0ea8",
+      "logical_id": "loft-insulation-cost-be9e9b-loft-insulation-gran-2d818c",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261227_115138-loft-insulation-cost/uk-loft-insulation/",
+      "title": "UK loft insulation grants and eligibility rules",
+      "summary": "UK homeowners can sometimes get loft insulation free or at a reduced cost, but only if they meet specific eligibility rules that differ between schemes and change over time.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "legacy-53557ddd890b26052336:page:88a8bcdd6d18fc8c6909d7ae"
+      },
+      "tags": [
+        "loft-insulation-cost-uk",
+        "uk-loft-insulation"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:693e5926ed2a257b042ca9027bf99dbb2e5df3593dea10c6dbe8599f9ad82afe",
+      "reconciliation_fingerprint": "sha256:9a75e6da381b457a7c167617c5a7f9b8d4b8d063f68b3f8ffcab2b818c0b8e78",
+      "updated_at": "2026-12-27T11:25:20Z"
+    },
+    {
+      "id": "legacy-53557ddd890b26052336:page:85ff24d4073ca3fe9119b4ad",
+      "logical_id": "loft-insulation-cost-be9e9b-loft-insulation-gran-2d818c-eco4-loft-insulation-99b812",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261227_115138-loft-insulation-cost/eco-4-grants/",
+      "title": "ECO 4 grants",
+      "summary": "ECO4 lets larger energy suppliers pay for loft insulation in low-income and benefit-receiving households, with rules varying by supplier.",
+      "hierarchy": {
+        "level": 3,
+        "parent_id": "legacy-53557ddd890b26052336:page:3bf57fc0ef5e5eef6b7a0ea8"
+      },
+      "tags": [
+        "loft-insulation-cost-uk",
+        "uk-loft-insulation",
+        "eco-4-grants"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:bf9646c68515b7db64326f00cfc60f851d8032e911dec06a36dc0d1d5b4aeae5",
+      "reconciliation_fingerprint": "sha256:320128cf0c59563416a1e752df4693223544900d349f934b7bb71aea9206a00a",
+      "updated_at": "2026-12-27T11:27:15Z"
+    },
+    {
+      "id": "legacy-53557ddd890b26052336:page:b51c9ec67198b68b8a2eff47",
+      "logical_id": "loft-insulation-cost-be9e9b-loft-insulation-gran-2d818c:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "https://branchoria-sites.github.io/website-20261227_115138-loft-insulation-cost/loft-insulation-cost-loft-insulation-gran/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of Loft Insulation Cost Loft Insulation Gran, covering ECO 4 grants.",
+      "hierarchy": {
+        "level": 3,
+        "parent_id": "legacy-53557ddd890b26052336:page:3bf57fc0ef5e5eef6b7a0ea8"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:b65a5d633f8c6f860c1e5865390525c9a7ee42481c30e39d323eb5c3ab6ff98c",
+      "reconciliation_fingerprint": "sha256:8c2832c3746ca473f938d34e853b3156e52b1226c26c6815d8b9c96bc3661c51",
+      "updated_at": "2026-12-27T11:48:09Z"
+    }
+  ]
+}
