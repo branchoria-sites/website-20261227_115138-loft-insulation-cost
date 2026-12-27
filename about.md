@@ -3,7 +3,7 @@ layout: default
 title: "About Loft Insulation Cost UK"
 permalink: /about/
 description: "What Loft Insulation Cost UK covers and how its content is produced."
-last_modified_at: "2026-12-27 11:49:52"
+last_modified_at: "2026-12-27 12:08:05"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -71,17 +71,17 @@ Coverage is not sold. Commercial considerations never determine which topics are
 
 ## Corrections {#corrections}
 
-If you find an error, report it via [the public issue tracker](https://github.com/branchoria-sites/website/issues). Confirmed errors are corrected and the page's updated date is revised.
+If you find an error, report it via [the public issue tracker](https://github.com/branchoria-sites/website-20261227_115138-loft-insulation-cost/issues). Confirmed errors are corrected and the page's updated date is revised.
 
 ## Updates {#updates}
 
-- 2026-12-27: Site generated and published. See the [project repository](https://github.com/branchoria-sites/website) for the source history.
+- 2026-12-27: Site generated and published. See the [project repository](https://github.com/branchoria-sites/website-20261227_115138-loft-insulation-cost) for the source history.
 
 Pages are reviewed and revised as the site is updated over time; the version published here is the current one. See also the [Privacy Policy](../privacy-policy/) and [Terms](../terms/).
 
 ## Contact {#contact}
 
-Corrections and feedback are welcome via [the public issue tracker](https://github.com/branchoria-sites/website/issues).
+Corrections and feedback are welcome via [the public issue tracker](https://github.com/branchoria-sites/website-20261227_115138-loft-insulation-cost/issues).
 
 <section class="provenance-block" aria-labelledby="provenance-heading">
 <h2 id="provenance-heading">How this guide was made</h2>

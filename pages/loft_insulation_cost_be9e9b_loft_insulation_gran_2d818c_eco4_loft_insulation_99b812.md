@@ -487,8 +487,8 @@ overview_data:
   - Contact your energy supplier directly and ask whether it still has ECO4 funding available for loft insulation.
   - Arrange a survey through the supplier or an approved installer and confirm in writing what is funded and whether you must pay a contribution.
   - Does my home meet the EPC rating? Check the EPC register first so you do not waste time on a property rated C or above that is unlikely to qualify.
-  summary: ECO4 is the current phase of the Energy Company Obligation, and it makes medium and large energy suppliers pay for loft insulation and other energy-saving measures in eligible households across England, Scotland and Wales. If someone in your home receives a qualifying benefit and your property has an energy performance certificate (EPC) rating of D to G — or E to G if you rent privately — you may be able to get loft insulation fully or partly funded.
-  intro: ECO4 is the current phase of the Energy Company Obligation, and it makes medium and large energy suppliers pay for loft insulation and other energy-saving measures in eligible households across England, Scotland and Wales. If someone in your home receives a qualifying benefit and your property has an energy performance certificate (EPC) rating of D to G — or E to G if you rent privately — you may be able to get loft insulation fully or partly funded.
+  summary: ECO4 runs until 31 December 2026, and work must be completed and lodged with Ofgem by that date, so timing matters more than the scheme details themselves. The sections below explain the eligibility rules, how supplier funding works in practice, and what to ask before committing.
+  intro: ECO4 runs until 31 December 2026, and work must be completed and lodged with Ofgem by that date, so timing matters more than the scheme details themselves. The sections below explain the eligibility rules, how supplier funding works in practice, and what to ask before committing.
   heading: Who qualifies for ECO 4 loft insulation funding
 source_count: 10
 ---

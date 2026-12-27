@@ -1,8 +1,64 @@
 {
   "schema_version": 1,
-  "links_scanned": 10,
+  "links_scanned": 18,
   "unreadable_destination_total": 10,
   "links": [
+    {
+      "page": "loft_insulation_cost_be9e9b.md",
+      "anchor": "https://www.checkatrade.com/blog/cost-guides/loft-insulation-cost/",
+      "target": "https://www.checkatrade.com/blog/cost-guides/loft-insulation-cost/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b.md",
+      "anchor": "https://www.which.co.uk/reviews/insulation/article/how-to-buy-loft-insulation/loft-insulation-costs-and-savings-abthT7S8rcJT",
+      "target": "https://www.which.co.uk/reviews/insulation/article/how-to-buy-loft-insulation/loft-insulation-costs-and-savings-abthT7S8rcJT",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b.md",
+      "anchor": "https://www.expertsure.com/uk/insulation/loft-insulation-cost/",
+      "target": "https://www.expertsure.com/uk/insulation/loft-insulation-cost/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b.md",
+      "anchor": "https://less.co.uk/home-improvements/insulation/loft-insulation-cost",
+      "target": "https://less.co.uk/home-improvements/insulation/loft-insulation-cost",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b.md",
+      "anchor": "https://www.ukhomeenergy.co.uk/guides/loft-insulation-guide/",
+      "target": "https://www.ukhomeenergy.co.uk/guides/loft-insulation-guide/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c.md",
+      "anchor": "https://www.uswitch.com/gas-electricity/guides/which-energy-efficiency-grants-are-you-eligible-for/",
+      "target": "https://www.uswitch.com/gas-electricity/guides/which-energy-efficiency-grants-are-you-eligible-for/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c.md",
+      "anchor": "https://www.theboltonnews.co.uk/news/5822067.insulation-grants/",
+      "target": "https://www.theboltonnews.co.uk/news/5822067.insulation-grants/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c.md",
+      "anchor": "https://www.which.co.uk/reviews/home-grants/article/insulation-grants-aGAZv8p9hGkY",
+      "target": "https://www.which.co.uk/reviews/home-grants/article/insulation-grants-aGAZv8p9hGkY",
+      "generic": false,
+      "probable_mismatch": false
+    },
     {
       "page": "loft_insulation_cost_be9e9b_loft_insulation_gran_2d818c_eco4_loft_insulation_99b812.md",
       "anchor": "https://warmhomeuk.co.uk/grants/loft-insulation/",
@@ -93,7 +149,7 @@
     "max_distinct_destinations_per_anchor": 1
   },
   "grants_authority": false,
-  "site_id": "legacy-53557ddd890b26052336",
+  "site_id": "loft-insulation-cost-uk",
   "pages_read": 5,
   "status": "measured"
 }

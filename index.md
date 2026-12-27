@@ -5,7 +5,7 @@ page_heading_title: "UK loft insulation: real costs, grants and payback"
 heading_title: "UK loft insulation: real costs, grants and payback"
 permalink: /
 home: true
-last_modified_at: "2026-12-27 11:49:53"
+last_modified_at: "2026-12-27 12:08:06"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished

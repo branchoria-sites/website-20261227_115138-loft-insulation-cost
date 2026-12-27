@@ -1,12 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T11:49:52Z",
-  "source_site_id": "legacy-53557ddd890b26052336",
-  "status": "disabled",
+  "generated_at": "2026-12-27T12:08:05Z",
+  "source_site_id": "loft-insulation-cost-uk",
   "approved_relationship_count": 0,
   "rendered_group_count": 0,
   "rendered_link_count": 0,
-  "rendered_site_link_count": 0,
   "underfilled_source_page_ids": [],
-  "failures": []
+  "failures": [],
+  "status": "ok"
 }

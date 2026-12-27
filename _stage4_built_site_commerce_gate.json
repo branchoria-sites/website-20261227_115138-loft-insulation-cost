@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-27T11:51:53",
+  "gate": "stage4_built_site_commerce",
+  "mode": "fail",
+  "passed": true,
+  "measured": true,
+  "reason": "",
+  "site_roots": [
+    "E:\\Temp\\opencode\\phx-loft\\wf\\_stage4_publish_repo_20261227_115141\\_site_local_smoke"
+  ],
+  "html_pages": 13,
+  "rendered_totals": {
+    "amazon_book_cards": 0,
+    "ebay_listing_cards": 0,
+    "affiliate_search_blocks": 0,
+    "total_rendered_commerce_units": 0
+  },
+  "pre_build_totals": {
+    "amazon_book_cards": 0,
+    "ebay_listing_cards": 0,
+    "affiliate_search_blocks": 0,
+    "total_rendered_commerce_units": 0
+  },
+  "census_status": "commerce_disabled",
+  "defect": "",
+  "commerce_intent": null,
+  "commerce_intent_reason": "no_brief",
+  "waived_commerce_findings": []
+}

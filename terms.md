@@ -3,7 +3,7 @@ layout: default
 title: "Terms"
 permalink: /terms/
 description: "Terms of use for this informational site."
-last_modified_at: "2026-12-27 11:49:52"
+last_modified_at: "2026-12-27 12:08:05"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -65,4 +65,4 @@ To the maximum extent permitted by law, the site's operators are not liable for 
 These terms may be updated over time; the version published on this page applies to your visit.
 ## Questions {#questions}
 
-If you have questions about this policy, contact the publishers via [the public issue tracker](https://github.com/branchoria-sites/website/issues).
+If you have questions about this policy, contact the publishers via [the public issue tracker](https://github.com/branchoria-sites/website-20261227_115138-loft-insulation-cost/issues).

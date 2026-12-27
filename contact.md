@@ -3,7 +3,7 @@ layout: default
 title: "Contact"
 permalink: /contact/
 description: "How to contact the publishers of Loft Insulation Cost UK."
-last_modified_at: "2026-12-27 11:49:52"
+last_modified_at: "2026-12-27 12:08:05"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -27,7 +27,7 @@ overview_data:
 ---
 Loft Insulation Cost UK is an independent editorial project. The most reliable way to reach the people behind it is through the contact route below.
 
-**Issue tracker:** https://github.com/branchoria-sites/website/issues
+**Issue tracker:** https://github.com/branchoria-sites/website-20261227_115138-loft-insulation-cost/issues
 
 This is a small project without support staff, so we cannot promise response times — but messages are read, and corrections are taken seriously.
 

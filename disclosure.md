@@ -3,7 +3,7 @@ layout: default
 title: "Affiliate & AI Disclosure"
 permalink: /disclosure/
 description: "How this site uses AI assistance and affiliate links."
-last_modified_at: "2026-12-27 11:49:52"
+last_modified_at: "2026-12-27 12:08:05"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -45,4 +45,4 @@ Commissions never determine what topics are covered or what conclusions are reac
 
 ## Corrections {#corrections}
 
-Spotting an error? Report it via [the public issue tracker](https://github.com/branchoria-sites/website/issues) and it will be reviewed.
+Spotting an error? Report it via [the public issue tracker](https://github.com/branchoria-sites/website-20261227_115138-loft-insulation-cost/issues) and it will be reviewed.
